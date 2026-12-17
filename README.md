@@ -1,9 +1,13 @@
-- 👋 Hi, I’m [@samaxuel](https://www.instagram.com/samaxuel/)
-- 👀 I’m interested in  aprender .
-- 🌱 I’m currently learning  noções básicas de lógica de programação.
-- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/samuel-de-castro-055654127/).
+# Samuel de Castro
 
-<!---
-samaxuel/samaxuel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Tudo é venda!**
+
+Accountant and founder of [Container Contábil](https://containercontabil.com.br), helping entrepreneurs and accountants in Brazil and abroad grow with strategic planning. Product Owner working with property management and internal audit systems.
+
+Here I publish open tools and playbooks at the intersection of accounting, product and automation:
+
+- Calculators and checklists for Brazilian entrepreneurs
+- Product Owner playbooks: discovery, backlog and acceptance criteria
+- AI automation workflows for accounting firms
+
+São Paulo, Brazil · [LinkedIn](https://www.linkedin.com/in/decastrosamuel) · [Instagram](https://instagram.com/osamueldecastro)
