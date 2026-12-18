@@ -1,13 +1,17 @@
 # Samuel de Castro
 
-**Tudo é venda!**
+**Contador e Product Owner no IATec** · Sócio-fundador da [Container Contábil](https://containercontabil.com.br/)
 
-Accountant and founder of [Container Contábil](https://containercontabil.com.br), helping entrepreneurs and accountants in Brazil and abroad grow with strategic planning. Product Owner working with property management and internal audit systems.
+Trabalho com produtos de gestão patrimonial e auditoria interna. Na contabilidade, uma pergunta que me interessa é como conciliar o valor de uma venda com o que chega à conta da empresa.
 
-Here I publish open tools and playbooks at the intersection of accounting, product and automation:
+## Da regra de negócio ao teste
 
-- Calculators and checklists for Brazilian entrepreneurs
-- Product Owner playbooks: discovery, backlog and acceptance criteria
-- AI automation workflows for accounting firms
+- **Contabilidade** — separar comissões, frete e estornos para conferir o repasse de um marketplace.
+- **Produto** — transformar exceções do processo em critérios de aceite que a equipe consiga testar.
+- **Automação** — identificar dados ausentes e evitar lançamentos duplicados em integrações.
 
-São Paulo, Brazil · [LinkedIn](https://www.linkedin.com/in/decastrosamuel) · [Instagram](https://instagram.com/osamueldecastro)
+## About me
+
+I’m an accountant, co-founder of Container Contábil and Product Owner at IATec. I work on property management and internal audit software, with a focus on turning business rules into testable product decisions.
+
+Brasil · [LinkedIn](https://www.linkedin.com/in/decastrosamuel/) · [Instagram](https://www.instagram.com/osamueldecastro/) · [YouTube](https://www.youtube.com/@osamueldecastro)
